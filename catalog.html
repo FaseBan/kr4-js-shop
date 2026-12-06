@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог чая — Листок</title>
+  <meta name="description" content="Каталог чайной лавки «Листок»: зелёный чай, улуны, пуэры, красный и белый чай с ценами и описанием вкуса.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo site-header__logo" href="index.html">
+        <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Листок</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="menu-toggle__icon" aria-hidden="true">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </span>
+        <span class="menu-toggle__label">Меню</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Чай недели</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+          <li class="breadcrumbs__item" aria-current="page">Каталог</li>
+        </ol>
+      </nav>
+
+      <section class="page-title" aria-labelledby="catalog-title">
+        <h1 class="page-title__text" id="catalog-title">Каталог чая</h1>
+        <p class="page-title__lead">12 сортов из пяти основных категорий. Все цены указаны за минимальную фасовку.</p>
+      </section>
+
+      <div class="catalog">
+        <!-- Статический блок фильтров -->
+        <aside class="filter" aria-label="Фильтры каталога">
+          <details class="filter-drawer" open>
+            <summary class="filter-drawer__summary">Фильтры</summary>
+            <div class="filter-drawer__body">
+              <form class="filter__form" action="catalog.html" method="get">
+            <fieldset class="filter__group">
+              <legend class="filter__legend">Вид чая</legend>
+              <label class="filter__option"><input type="checkbox" name="type" value="green" checked> Зелёный</label>
+              <label class="filter__option"><input type="checkbox" name="type" value="oolong" checked> Улун</label>
+              <label class="filter__option"><input type="checkbox" name="type" value="puer" checked> Пуэр</label>
+              <label class="filter__option"><input type="checkbox" name="type" value="red" checked> Красный</label>
+              <label class="filter__option"><input type="checkbox" name="type" value="white" checked> Белый</label>
+            </fieldset>
+            <fieldset class="filter__group">
+              <legend class="filter__legend">Цена, ₽</legend>
+              <div class="filter__range">
+                <label class="visually-hidden" for="price-from">Цена от</label>
+                <input class="form__input" type="number" id="price-from" name="price_from" placeholder="от" min="0" step="50">
+                <label class="visually-hidden" for="price-to">Цена до</label>
+                <input class="form__input" type="number" id="price-to" name="price_to" placeholder="до" min="0" step="50">
+              </div>
+            </fieldset>
+            <fieldset class="filter__group">
+              <legend class="filter__legend">Крепость</legend>
+              <label class="filter__option"><input type="radio" name="strength" value="any" checked> Любая</label>
+              <label class="filter__option"><input type="radio" name="strength" value="light"> Мягкий</label>
+              <label class="filter__option"><input type="radio" name="strength" value="medium"> Средний</label>
+              <label class="filter__option"><input type="radio" name="strength" value="strong"> Крепкий</label>
+            </fieldset>
+            <fieldset class="filter__group">
+              <legend class="filter__legend">Наличие</legend>
+              <label class="filter__option"><input type="checkbox" name="in_stock" value="1"> Только в наличии</label>
+              <label class="filter__option"><input type="checkbox" name="sale" value="1"> Со скидкой</label>
+            </fieldset>
+            <button class="button button--wide" type="submit">Применить</button>
+          </form>
+            </div>
+          </details>
+        </aside>
+
+        <div class="catalog__content">
+          <nav aria-label="Категории каталога">
+            <ul class="catalog__chips">
+              <li><a class="chip chip--active" href="#main">Все</a></li>
+              <li><a class="chip" href="#green">Зелёный</a></li>
+              <li><a class="chip" href="#oolong">Улун</a></li>
+              <li><a class="chip" href="#puer">Пуэр</a></li>
+              <li><a class="chip" href="#red">Красный</a></li>
+              <li><a class="chip" href="#white">Белый</a></li>
+            </ul>
+          </nav>
+
+          <div class="catalog__toolbar">
+            <p class="catalog__count">Найдено: <strong>12 товаров</strong></p>
+            <div class="catalog__sort">
+              <label for="sort">Сортировка:</label>
+              <select class="form__select form__select--auto" id="sort" name="sort">
+                <option value="popular">По популярности</option>
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="price-desc">Сначала дороже</option>
+                <option value="new">Новинки</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Зелёный -->
+          <section class="catalog__group" id="green" aria-labelledby="green-title">
+            <h2 class="catalog__group-title" id="green-title">Зелёный чай <span class="catalog__group-count">3 сорта</span></h2>
+            <div class="product-grid">
+              <article class="product-card">
+                <span class="product-card__badge product-card__badge--new">Новинка</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-green-480.webp 480w, images/tea-green-640.webp 640w, images/tea-green-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-green-640.png" srcset="images/tea-green-480.png 480w, images/tea-green-640.png 640w, images/tea-green-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Зелёный</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Лунцзин «Колодец дракона»</a></h3>
+                  <p class="product-card__description">Вкус свежих орехов и молодого гороха, долгое сладкое послевкусие.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">1 050 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-green-480.webp 480w, images/tea-green-640.webp 640w, images/tea-green-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-green-640.png" srcset="images/tea-green-480.png 480w, images/tea-green-640.png 640w, images/tea-green-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Зелёный</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Би Ло Чунь «Изумрудные спирали»</a></h3>
+                  <p class="product-card__description">Скрученные листочки, фруктово-цветочный аромат, лёгкий и освежающий вкус.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">920 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-green-480.webp 480w, images/tea-green-640.webp 640w, images/tea-green-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-green-640.png" srcset="images/tea-green-480.png 480w, images/tea-green-640.png 640w, images/tea-green-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Зелёный</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Хуан Шань Мао Фэн</a></h3>
+                  <p class="product-card__description">Горный чай с ворсистыми почками, тонкий аромат орхидеи.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">690 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Улун -->
+          <section class="catalog__group" id="oolong" aria-labelledby="oolong-title">
+            <h2 class="catalog__group-title" id="oolong-title">Улун <span class="catalog__group-count">3 сорта</span></h2>
+            <div class="product-grid">
+              <article class="product-card product-card--hit">
+                <span class="product-card__badge product-card__badge--hit">Хит</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-oolong-480.webp 480w, images/tea-oolong-640.webp 640w, images/tea-oolong-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-oolong-640.png" srcset="images/tea-oolong-480.png 480w, images/tea-oolong-640.png 640w, images/tea-oolong-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Улун</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Те Гуань Инь</a></h3>
+                  <p class="product-card__description">Светлый улун с ароматом сирени и сливочным послевкусием.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">890 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-oolong-480.webp 480w, images/tea-oolong-640.webp 640w, images/tea-oolong-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-oolong-640.png" srcset="images/tea-oolong-480.png 480w, images/tea-oolong-640.png 640w, images/tea-oolong-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Улун</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Да Хун Пао «Большой красный халат»</a></h3>
+                  <p class="product-card__description">Утёсный улун сильной обжарки: ноты карамели, печёного хлеба и камня.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">1 290 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card product-card--discount">
+                <span class="product-card__badge product-card__badge--discount">−15%</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-oolong-480.webp 480w, images/tea-oolong-640.webp 640w, images/tea-oolong-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-oolong-640.png" srcset="images/tea-oolong-480.png 480w, images/tea-oolong-640.png 640w, images/tea-oolong-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Улун</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Молочный улун Най Сян</a></h3>
+                  <p class="product-card__description">Мягкий тайваньский улун со сливочным ароматом. Любимец новичков.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price"><s class="product-card__price-old">800 ₽</s>680 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Пуэр -->
+          <section class="catalog__group" id="puer" aria-labelledby="puer-title">
+            <h2 class="catalog__group-title" id="puer-title">Пуэр <span class="catalog__group-count">2 сорта</span></h2>
+            <div class="product-grid">
+              <article class="product-card product-card--discount">
+                <span class="product-card__badge product-card__badge--discount">−20%</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-puer-480.webp 480w, images/tea-puer-640.webp 640w, images/tea-puer-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-puer-640.png" srcset="images/tea-puer-480.png 480w, images/tea-puer-640.png 640w, images/tea-puer-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Пуэр</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Шу пуэр «Гун Тин»</a></h3>
+                  <p class="product-card__description">Выдержанный тёмный пуэр с нотами сухофруктов и древесины.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price"><s class="product-card__price-old">1 200 ₽</s>960 ₽ <span class="product-card__unit">/ 100 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-puer-480.webp 480w, images/tea-puer-640.webp 640w, images/tea-puer-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-puer-640.png" srcset="images/tea-puer-480.png 480w, images/tea-puer-640.png 640w, images/tea-puer-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Пуэр</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Шэн пуэр «Мэнхай» 2018</a></h3>
+                  <p class="product-card__description">Прессованный блин 357 г. Яркий вкус с лёгкой терпкостью и абрикосовой нотой.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">2 400 ₽ <span class="product-card__unit">/ 357 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Красный -->
+          <section class="catalog__group" id="red" aria-labelledby="red-title">
+            <h2 class="catalog__group-title" id="red-title">Красный чай <span class="catalog__group-count">2 сорта</span></h2>
+            <div class="product-grid">
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-red-480.webp 480w, images/tea-red-640.webp 640w, images/tea-red-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-red-640.png" srcset="images/tea-red-480.png 480w, images/tea-red-640.png 640w, images/tea-red-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Красный</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Дянь Хун «Золотые почки»</a></h3>
+                  <p class="product-card__description">Медовая сладость и нота какао. Отлично подходит к десертам.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">780 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card product-card--sold-out">
+                <span class="product-card__badge product-card__badge--sold-out">Нет в наличии</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-red-480.webp 480w, images/tea-red-640.webp 640w, images/tea-red-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-red-640.png" srcset="images/tea-red-480.png 480w, images/tea-red-640.png 640w, images/tea-red-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Красный</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Цзинь Цзюнь Мэй</a></h3>
+                  <p class="product-card__description">Элитный чай из одних почек. Ожидаем новую партию в январе.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">1 900 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <span class="button button--small button--disabled product-card__button" aria-disabled="true">Ожидается</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Белый -->
+          <section class="catalog__group" id="white" aria-labelledby="white-title">
+            <h2 class="catalog__group-title" id="white-title">Белый чай <span class="catalog__group-count">2 сорта</span></h2>
+            <div class="product-grid">
+              <article class="product-card">
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-white-480.webp 480w, images/tea-white-640.webp 640w, images/tea-white-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-white-640.png" srcset="images/tea-white-480.png 480w, images/tea-white-640.png 640w, images/tea-white-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Белый</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Бай Му Дань «Белый пион»</a></h3>
+                  <p class="product-card__description">Нежный чай с ароматом луговых трав и сухофруктов. Почти без кофеина.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">740 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card">
+                <span class="product-card__badge product-card__badge--new">Новинка</span>
+                <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true"><picture>
+              <source type="image/webp" srcset="images/tea-white-480.webp 480w, images/tea-white-640.webp 640w, images/tea-white-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw">
+              <img class="product-card__image" src="images/tea-white-640.png" srcset="images/tea-white-480.png 480w, images/tea-white-640.png 640w, images/tea-white-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="" width="320" height="220" loading="lazy">
+            </picture></a>
+                <div class="product-card__body">
+                  <p class="product-card__category">Белый</p>
+                  <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Бай Хао Инь Чжэнь «Серебряные иглы»</a></h3>
+                  <p class="product-card__description">Только серебристые почки ранней весны. Тонкий медово-дынный вкус.</p>
+                  <div class="product-card__footer">
+                    <p class="product-card__price">1 650 ₽ <span class="product-card__unit">/ 50 г</span></p>
+                    <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <div class="cta-banner">
+            <div>
+              <h2 class="cta-banner__title">Не нашли нужный сорт?</h2>
+              <p class="cta-banner__text">Напишите нам — привезём под заказ из следующей поставки.</p>
+            </div>
+            <div class="button-group">
+              <a class="button button--accent" href="order.html">Оставить заявку</a>
+              <a class="button button--secondary" href="contacts.html">Контакты</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <a class="logo" href="index.html">
+          <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+          <span class="logo__text">Листок</span>
+        </a>
+        <p class="site-footer__text">Чайная лавка с 2019 года. Привозим настоящий китайский чай и учим его заваривать.</p>
+      </div>
+      <nav aria-label="Разделы сайта">
+        <h2 class="site-footer__title">Магазин</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="order.html">Оформить заявку</a></li>
+          <li><a class="site-footer__link" href="delivery.html">Доставка и оплата</a></li>
+          <li><a class="site-footer__link" href="delivery.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Быстрые ссылки">
+        <h2 class="site-footer__title">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="site-footer__title">Контакты</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a class="site-footer__link" href="mailto:hello@listok-tea.ru">hello@listok-tea.ru</a></li>
+          <li>Москва, ул. Чайная, 12</li>
+          <li><a class="site-footer__link" href="contacts.html">Все контакты →</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>© 2026 Чайная лавка «Листок». Учебный проект КР №1.</p>
+        <p>Сделано на HTML и CSS</p>
+      </div>
+    </div>
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

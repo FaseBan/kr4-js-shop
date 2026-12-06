@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заявки — Листок</title>
+  <meta name="description" content="Оформите заявку на покупку чая в лавке «Листок»: выберите сорт, фасовку и способ доставки — менеджер свяжется с вами.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo site-header__logo" href="index.html">
+        <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Листок</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="menu-toggle__icon" aria-hidden="true">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </span>
+        <span class="menu-toggle__label">Меню</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Чай недели</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button button--small button--accent site-header__cta" href="order.html" aria-current="page">Оформить заявку</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+          <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="catalog.html">Каталог</a></li>
+          <li class="breadcrumbs__item" aria-current="page">Оформление заявки</li>
+        </ol>
+      </nav>
+
+      <section class="page-title" aria-labelledby="order-title">
+        <h1 class="page-title__text" id="order-title">Оформление заявки</h1>
+        <p class="page-title__lead">Заполните форму — менеджер свяжется с вами в течение часа, подтвердит наличие и стоимость доставки.</p>
+      </section>
+
+      <div class="order-layout">
+        <form class="form form--order" action="success.html" method="get">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">1. Контактные данные</legend>
+            <div class="form__field form__field--full">
+              <label class="form__label" for="order-name">Имя и фамилия <span class="form__required" aria-hidden="true">*</span></label>
+              <input class="form__input" type="text" id="order-name" name="name" autocomplete="name" placeholder="Иван Иванов" minlength="2" required>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="order-email">E-mail <span class="form__required" aria-hidden="true">*</span></label>
+              <input class="form__input" type="email" id="order-email" name="email" autocomplete="email" placeholder="name@example.ru" aria-describedby="order-email-hint" required>
+              <span class="form__hint" id="order-email-hint">Пришлём подтверждение и трек-номер</span>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="order-phone">Телефон <span class="form__required" aria-hidden="true">*</span></label>
+              <input class="form__input" type="tel" id="order-phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" pattern="[\+0-9\s\-\(\)]{10,18}" aria-describedby="order-phone-hint" required>
+              <span class="form__hint" id="order-phone-hint">Формат: +7 (900) 000-00-00</span>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">2. Заказ</legend>
+            <div class="form__field form__field--full">
+              <label class="form__label" for="order-product">Товар <span class="form__required" aria-hidden="true">*</span></label>
+              <select class="form__select" id="order-product" name="product" required>
+                <option value="">— Выберите сорт чая —</option>
+                <optgroup label="Зелёный">
+                  <option value="longjing">Лунцзин «Колодец дракона» — 1 050 ₽</option>
+                  <option value="biluochun">Би Ло Чунь — 920 ₽</option>
+                  <option value="maofeng">Хуан Шань Мао Фэн — 690 ₽</option>
+                </optgroup>
+                <optgroup label="Улун">
+                  <option value="tieguanyin" selected>Те Гуань Инь — 890 ₽</option>
+                  <option value="dahongpao">Да Хун Пао — 1 290 ₽</option>
+                  <option value="naixiang">Молочный улун Най Сян — 680 ₽</option>
+                </optgroup>
+                <optgroup label="Пуэр">
+                  <option value="shu-gongting">Шу пуэр «Гун Тин» — 960 ₽</option>
+                  <option value="sheng-menghai">Шэн пуэр «Мэнхай» 2018 — 2 400 ₽</option>
+                </optgroup>
+                <optgroup label="Красный и белый">
+                  <option value="dianhong">Дянь Хун «Золотые почки» — 780 ₽</option>
+                  <option value="baimudan">Бай Му Дань «Белый пион» — 740 ₽</option>
+                  <option value="yinzhen">Бай Хао Инь Чжэнь — 1 650 ₽</option>
+                </optgroup>
+                <option value="set">Подобрать стартовый набор</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <span class="form__label" id="order-weight-label">Фасовка</span>
+              <div class="form__choices" role="radiogroup" aria-labelledby="order-weight-label">
+                <label class="form__choice"><input type="radio" name="weight" value="50" checked> 50 г</label>
+                <label class="form__choice"><input type="radio" name="weight" value="100"> 100 г</label>
+                <label class="form__choice"><input type="radio" name="weight" value="250"> 250 г</label>
+              </div>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="order-quantity">Количество упаковок</label>
+              <input class="form__input" type="number" id="order-quantity" name="quantity" value="1" min="1" max="20">
+            </div>
+          </fieldset>
+
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">3. Доставка</legend>
+            <div class="form__field form__field--full">
+              <span class="form__label" id="order-delivery-label">Способ получения</span>
+              <div class="form__choices" role="radiogroup" aria-labelledby="order-delivery-label">
+                <label class="form__choice"><input type="radio" name="delivery" value="courier" checked> Курьер</label>
+                <label class="form__choice"><input type="radio" name="delivery" value="pickup-point"> Пункт выдачи</label>
+                <label class="form__choice"><input type="radio" name="delivery" value="post"> Почта России</label>
+                <label class="form__choice"><input type="radio" name="delivery" value="self"> Самовывоз</label>
+              </div>
+            </div>
+            <div class="form__field form__field--full">
+              <label class="form__label" for="order-address">Адрес доставки</label>
+              <input class="form__input" type="text" id="order-address" name="address" autocomplete="street-address" placeholder="Город, улица, дом, квартира">
+            </div>
+            <div class="form__field form__field--full">
+              <label class="form__label" for="order-comment">Комментарий к заказу</label>
+              <textarea class="form__textarea" id="order-comment" name="comment" rows="4" maxlength="500" placeholder="Например: удобное время доставки или пожелания по вкусу" aria-describedby="order-comment-hint"></textarea>
+              <span class="form__hint" id="order-comment-hint">До 500 символов</span>
+            </div>
+          </fieldset>
+
+          <label class="form__consent">
+            <input type="checkbox" id="order-consent" name="consent" value="yes" required>
+            <span>Я согласен на обработку персональных данных и принимаю <a href="delivery.html#faq">условия заказа</a> <span class="form__required" aria-hidden="true">*</span></span>
+          </label>
+
+          <div class="form__actions">
+            <button class="button" type="submit">Отправить заявку</button>
+            <button class="button button--secondary" type="reset">Очистить форму</button>
+          </div>
+          <p class="form__note">Поля, отмеченные <span class="form__required">*</span>, обязательны для заполнения.</p>
+        </form>
+
+        <aside class="order-aside" aria-labelledby="order-steps-title">
+          <div class="info-card">
+            <h2 class="info-card__title" id="order-steps-title">Как проходит заказ</h2>
+            <ol class="info-card__list">
+              <li>Вы оставляете заявку на сайте.</li>
+              <li>Менеджер звонит и подтверждает заказ.</li>
+              <li>Мы фасуем чай в день оплаты.</li>
+              <li>Вы получаете посылку и трек-номер.</li>
+            </ol>
+          </div>
+          <div class="info-card info-card--accent">
+            <h2 class="info-card__title">Подарок к заказу</h2>
+            <p>При заказе от 3 000 ₽ — бесплатная доставка и пробник нового сорта.</p>
+          </div>
+          <div class="info-card">
+            <h2 class="info-card__title">Остались вопросы?</h2>
+            <p>Позвоните: <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>или загляните в раздел <a href="delivery.html#faq">FAQ</a>.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <a class="logo" href="index.html">
+          <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+          <span class="logo__text">Листок</span>
+        </a>
+        <p class="site-footer__text">Чайная лавка с 2019 года. Привозим настоящий китайский чай и учим его заваривать.</p>
+      </div>
+      <nav aria-label="Разделы сайта">
+        <h2 class="site-footer__title">Магазин</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="order.html">Оформить заявку</a></li>
+          <li><a class="site-footer__link" href="delivery.html">Доставка и оплата</a></li>
+          <li><a class="site-footer__link" href="delivery.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Быстрые ссылки">
+        <h2 class="site-footer__title">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="site-footer__title">Контакты</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a class="site-footer__link" href="mailto:hello@listok-tea.ru">hello@listok-tea.ru</a></li>
+          <li>Москва, ул. Чайная, 12</li>
+          <li><a class="site-footer__link" href="contacts.html">Все контакты →</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>© 2026 Чайная лавка «Листок». Учебный проект КР №1.</p>
+        <p>Сделано на HTML и CSS</p>
+      </div>
+    </div>
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

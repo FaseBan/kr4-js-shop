@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка отправлена — Листок</title>
+  <meta name="description" content="Спасибо за заявку в чайной лавке «Листок». Менеджер свяжется с вами в ближайшее время.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo site-header__logo" href="index.html">
+        <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Листок</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="menu-toggle__icon" aria-hidden="true">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </span>
+        <span class="menu-toggle__label">Меню</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Чай недели</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="delivery.html">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="message" aria-labelledby="success-title">
+        <span class="message__icon" aria-hidden="true">✓</span>
+        <h1 id="success-title">Спасибо! Заявка отправлена</h1>
+        <p class="message__text">Мы получили ваше сообщение. Менеджер свяжется с вами в течение часа в рабочее время (Пн–Пт 10:00–21:00, Сб–Вс 11:00–20:00).</p>
+        <p class="message__text">Пока ждёте — загляните в наш каталог или почитайте, как заваривать чай.</p>
+        <div class="button-group">
+          <a class="button" href="catalog.html">Вернуться в каталог</a>
+          <a class="button button--secondary" href="index.html">На главную</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <a class="logo" href="index.html">
+          <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+          <span class="logo__text">Листок</span>
+        </a>
+        <p class="site-footer__text">Чайная лавка с 2019 года. Привозим настоящий китайский чай и учим его заваривать.</p>
+      </div>
+      <nav aria-label="Разделы сайта">
+        <h2 class="site-footer__title">Магазин</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="order.html">Оформить заявку</a></li>
+          <li><a class="site-footer__link" href="delivery.html">Доставка и оплата</a></li>
+          <li><a class="site-footer__link" href="delivery.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Быстрые ссылки">
+        <h2 class="site-footer__title">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="site-footer__title">Контакты</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a class="site-footer__link" href="mailto:hello@listok-tea.ru">hello@listok-tea.ru</a></li>
+          <li>Москва, ул. Чайная, 12</li>
+          <li><a class="site-footer__link" href="contacts.html">Все контакты →</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>© 2026 Чайная лавка «Листок». Учебный проект КР №1.</p>
+        <p>Сделано на HTML и CSS</p>
+      </div>
+    </div>
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

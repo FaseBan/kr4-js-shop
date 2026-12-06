@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доставка и оплата — Листок</title>
+  <meta name="description" content="Способы и стоимость доставки чая по Москве и России, оплата и ответы на частые вопросы покупателей лавки «Листок».">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo site-header__logo" href="index.html">
+        <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Листок</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="menu-toggle__icon" aria-hidden="true">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </span>
+        <span class="menu-toggle__label">Меню</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Чай недели</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="delivery.html" aria-current="page">Доставка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+          <li class="breadcrumbs__item" aria-current="page">Доставка и оплата</li>
+        </ol>
+      </nav>
+
+      <section class="page-title" aria-labelledby="delivery-title">
+        <h1 class="page-title__text" id="delivery-title">Доставка и оплата</h1>
+        <p class="page-title__lead">Отправляем заказы в день оплаты. Бесплатная доставка — при заказе от 3 000 ₽.</p>
+        <nav aria-label="Разделы страницы">
+          <ul class="catalog__chips">
+            <li><a class="chip" href="#tariffs">Тарифы</a></li>
+            <li><a class="chip" href="#payment">Оплата</a></li>
+            <li><a class="chip" href="#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="product__section" id="tariffs" aria-labelledby="tariffs-title">
+        <h2 id="tariffs-title">Сравнение способов доставки</h2>
+        <div class="table-wrapper">
+          <table class="data-table data-table--responsive">
+            <caption class="data-table__caption">Стоимость и сроки доставки по России</caption>
+            <thead>
+              <tr>
+                <th class="data-table__head-cell" scope="col">Способ</th>
+                <th class="data-table__head-cell" scope="col">Регион</th>
+                <th class="data-table__head-cell" scope="col">Срок</th>
+                <th class="data-table__head-cell" scope="col">Стоимость</th>
+                <th class="data-table__head-cell" scope="col">Бесплатно от</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="data-table__row"><th class="data-table__cell data-table__cell--name" scope="row">Курьер</th><td class="data-table__cell">Москва в пределах МКАД</td><td class="data-table__cell">1 день</td><td class="data-table__cell">350 ₽</td><td class="data-table__cell">3 000 ₽</td></tr>
+              <tr class="data-table__row"><th class="data-table__cell data-table__cell--name" scope="row">Пункт выдачи</th><td class="data-table__cell">Вся Россия</td><td class="data-table__cell">2–5 дней</td><td class="data-table__cell">от 250 ₽</td><td class="data-table__cell">3 000 ₽</td></tr>
+              <tr class="data-table__row"><th class="data-table__cell data-table__cell--name" scope="row">Почта России</th><td class="data-table__cell">Вся Россия</td><td class="data-table__cell">5–14 дней</td><td class="data-table__cell">от 300 ₽</td><td class="data-table__cell">5 000 ₽</td></tr>
+              <tr class="data-table__row"><th class="data-table__cell data-table__cell--name" scope="row">Самовывоз</th><td class="data-table__cell">Москва, ул. Чайная, 12</td><td class="data-table__cell">В день заказа</td><td class="data-table__cell data-table__cell--highlight">Бесплатно</td><td class="data-table__cell">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="payment" aria-labelledby="payment-title">
+        <h2 id="payment-title">Способы оплаты</h2>
+        <ul class="advantages__list">
+          <li class="advantage">
+            <span class="advantage__icon" aria-hidden="true">💳</span>
+            <h3 class="advantage__title">Картой онлайн</h3>
+            <p class="advantage__text">Ссылку на оплату пришлём после подтверждения заказа.</p>
+          </li>
+          <li class="advantage">
+            <span class="advantage__icon" aria-hidden="true">📱</span>
+            <h3 class="advantage__title">СБП</h3>
+            <p class="advantage__text">Оплата по QR-коду без комиссии.</p>
+          </li>
+          <li class="advantage">
+            <span class="advantage__icon" aria-hidden="true">💵</span>
+            <h3 class="advantage__title">При получении</h3>
+            <p class="advantage__text">Наличными или картой курьеру и в пункте выдачи.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Частые вопросы</h2>
+        <div class="faq">
+          <details class="faq__item" open>
+            <summary class="faq__question">Как правильно хранить чай?</summary>
+            <p class="faq__answer">В закрытой упаковке, в сухом тёмном месте, вдали от продуктов с сильным запахом. Пуэр любит доступ воздуха, остальные сорта — герметичность.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Можно ли вернуть чай, если он не понравился?</summary>
+            <p class="faq__answer">Если упаковка не вскрыта — да, в течение 14 дней. Если вкус не подошёл, мы бесплатно поможем подобрать другой сорт для следующего заказа.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Есть ли пробники?</summary>
+            <p class="faq__answer">Да, к каждому заказу от 3 000 ₽ мы добавляем пробник 10 г. Также можно заказать набор-дегустацию из 5 сортов.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Как отследить посылку?</summary>
+            <p class="faq__answer">Трек-номер придёт на e-mail, указанный в <a href="order.html">заявке</a>, в день отправки.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Не нашёл ответ на свой вопрос</summary>
+            <p class="faq__answer">Напишите нам через <a href="contacts.html#feedback">форму обратной связи</a> или позвоните по телефону <a href="tel:+74951234567">+7 (495) 123-45-67</a>.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <a class="logo" href="index.html">
+          <img class="logo__image" src="images/logo.svg" alt="" width="40" height="40">
+          <span class="logo__text">Листок</span>
+        </a>
+        <p class="site-footer__text">Чайная лавка с 2019 года. Привозим настоящий китайский чай и учим его заваривать.</p>
+      </div>
+      <nav aria-label="Разделы сайта">
+        <h2 class="site-footer__title">Магазин</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="order.html">Оформить заявку</a></li>
+          <li><a class="site-footer__link" href="delivery.html">Доставка и оплата</a></li>
+          <li><a class="site-footer__link" href="delivery.html#faq">Вопросы и ответы</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Быстрые ссылки">
+        <h2 class="site-footer__title">На главной</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+          <li><a class="site-footer__link" href="index.html#reviews">Отзывы</a></li>
+          <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="site-footer__title">Контакты</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a class="site-footer__link" href="mailto:hello@listok-tea.ru">hello@listok-tea.ru</a></li>
+          <li>Москва, ул. Чайная, 12</li>
+          <li><a class="site-footer__link" href="contacts.html">Все контакты →</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>© 2026 Чайная лавка «Листок». Учебный проект КР №1.</p>
+        <p>Сделано на HTML и CSS</p>
+      </div>
+    </div>
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
