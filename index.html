@@ -8,6 +8,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -35,7 +36,12 @@
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
-      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему">☾ Тёмная</button>
+        <a class="button button--small cart-link" href="cart.html">
+          Корзина <span class="badge-count" data-cart-count>0</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -110,82 +116,7 @@
           <a class="button button--secondary button--small" href="catalog.html">Весь каталог →</a>
         </div>
 
-        <div class="product-grid">
-          <article class="product-card product-card--hit">
-            <span class="product-card__badge product-card__badge--hit">Хит</span>
-            <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true">
-              <picture>
-              <source type="image/webp" srcset="images/tea-oolong-480.webp 480w, images/tea-oolong-640.webp 640w, images/tea-oolong-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw">
-              <img class="product-card__image" src="images/tea-oolong-640.png" srcset="images/tea-oolong-480.png 480w, images/tea-oolong-640.png 640w, images/tea-oolong-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw" alt="" width="320" height="220" loading="lazy">
-            </picture>
-            </a>
-            <div class="product-card__body">
-              <p class="product-card__category">Улун</p>
-              <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Те Гуань Инь</a></h3>
-              <p class="product-card__description">Светлый улун с цветочным ароматом сирени и сливочным послевкусием.</p>
-              <div class="product-card__footer">
-                <p class="product-card__price">890 ₽ <span class="product-card__unit">/ 50 г</span></p>
-                <a class="button button--small product-card__button" href="product.html">Подробнее</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card product-card--discount">
-            <span class="product-card__badge product-card__badge--discount">−20%</span>
-            <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true">
-              <picture>
-              <source type="image/webp" srcset="images/tea-puer-480.webp 480w, images/tea-puer-640.webp 640w, images/tea-puer-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw">
-              <img class="product-card__image" src="images/tea-puer-640.png" srcset="images/tea-puer-480.png 480w, images/tea-puer-640.png 640w, images/tea-puer-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw" alt="" width="320" height="220" loading="lazy">
-            </picture>
-            </a>
-            <div class="product-card__body">
-              <p class="product-card__category">Пуэр</p>
-              <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Шу пуэр «Гун Тин»</a></h3>
-              <p class="product-card__description">Выдержанный тёмный пуэр с нотами сухофруктов и древесины. Бодрит не хуже кофе.</p>
-              <div class="product-card__footer">
-                <p class="product-card__price"><s class="product-card__price-old">1 200 ₽</s>960 ₽ <span class="product-card__unit">/ 100 г</span></p>
-                <a class="button button--small product-card__button" href="product.html">Подробнее</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <span class="product-card__badge product-card__badge--new">Новинка</span>
-            <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true">
-              <picture>
-              <source type="image/webp" srcset="images/tea-green-480.webp 480w, images/tea-green-640.webp 640w, images/tea-green-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw">
-              <img class="product-card__image" src="images/tea-green-640.png" srcset="images/tea-green-480.png 480w, images/tea-green-640.png 640w, images/tea-green-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw" alt="" width="320" height="220" loading="lazy">
-            </picture>
-            </a>
-            <div class="product-card__body">
-              <p class="product-card__category">Зелёный</p>
-              <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Лунцзин «Колодец дракона»</a></h3>
-              <p class="product-card__description">Плоские листья весеннего сбора, вкус свежих орехов и молодого гороха.</p>
-              <div class="product-card__footer">
-                <p class="product-card__price">1 050 ₽ <span class="product-card__unit">/ 50 г</span></p>
-                <a class="button button--small product-card__button" href="product.html">Подробнее</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <a class="product-card__image-link" href="product.html" tabindex="-1" aria-hidden="true">
-              <picture>
-              <source type="image/webp" srcset="images/tea-red-480.webp 480w, images/tea-red-640.webp 640w, images/tea-red-960.webp 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw">
-              <img class="product-card__image" src="images/tea-red-640.png" srcset="images/tea-red-480.png 480w, images/tea-red-640.png 640w, images/tea-red-960.png 960w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw" alt="" width="320" height="220" loading="lazy">
-            </picture>
-            </a>
-            <div class="product-card__body">
-              <p class="product-card__category">Красный</p>
-              <h3 class="product-card__title"><a class="product-card__title-link" href="product.html">Дянь Хун «Золотые почки»</a></h3>
-              <p class="product-card__description">Мягкий юньнаньский красный чай с медовой сладостью и нотой какао.</p>
-              <div class="product-card__footer">
-                <p class="product-card__price">780 ₽ <span class="product-card__unit">/ 50 г</span></p>
-                <a class="button button--small product-card__button" href="product.html">Подробнее</a>
-              </div>
-            </div>
-          </article>
-        </div>
+        <div class="product-grid" id="popular-grid" aria-live="polite"></div>
       </div>
     </section>
 
@@ -302,6 +233,11 @@
     </div>
     <a class="to-top" href="#top" aria-label="Наверх">↑</a>
   </footer>
+    <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

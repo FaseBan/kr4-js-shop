@@ -8,6 +8,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -35,7 +36,12 @@
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
-      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему">☾ Тёмная</button>
+        <a class="button button--small cart-link" href="cart.html">
+          Корзина <span class="badge-count" data-cart-count>0</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -46,7 +52,7 @@
           <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
           <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="catalog.html">Каталог</a></li>
           <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="catalog.html#oolong">Улун</a></li>
-          <li class="breadcrumbs__item" aria-current="page">Те Гуань Инь</li>
+          <li class="breadcrumbs__item" id="product-breadcrumb-current" aria-current="page">Те Гуань Инь</li>
         </ol>
       </nav>
 
@@ -66,10 +72,10 @@
         </div>
 
         <div class="product__info">
-          <p class="product-card__category">Улун · Фуцзянь, Китай</p>
+          <p class="product-card__category" id="product-category-label">Улун · Фуцзянь, Китай</p>
           <h1 class="product__title" id="product-title">Те Гуань Инь «Железная богиня милосердия»</h1>
           <p class="product__rating">★★★★★ <span class="product__rating-count">4,9 · 128 отзывов</span></p>
-          <p>Классический светлый улун слабой ферментации. В аромате — сирень, ландыш и свежая зелень, во вкусе — сливочная сладость и долгое цветочное послевкусие. Выдерживает до 8 проливов.</p>
+          <p id="product-short-desc">Классический светлый улун слабой ферментации. В аромате — сирень, ландыш и свежая зелень, во вкусе — сливочная сладость и долгое цветочное послевкусие. Выдерживает до 8 проливов.</p>
 
           <form class="product__form" action="order.html" method="get">
             <fieldset class="product__options">
@@ -91,11 +97,12 @@
             </fieldset>
             <input type="hidden" name="product" value="tieguanyin">
 
-            <p class="product__price">890 ₽ <span class="product__price-unit">за 50 г</span></p>
+            <p class="product__price"><span id="product-price-value">890 ₽</span> <span class="product__price-unit">за 50 г</span></p>
             <p class="product__stock">В наличии · отправим сегодня</p>
 
             <div class="button-group">
-              <button class="button" type="submit">Оформить заявку</button>
+              <button class="button" type="button" id="product-add-to-cart" data-product-id="4">В корзину</button>
+              <button class="button button--secondary" type="submit">Оформить заявку</button>
               <!-- Без JS ссылка ведёт на страницу заявки, с JS открывает модальное окно -->
               <a class="button button--secondary" href="order.html" data-modal-open="quick-order">Купить в 1 клик</a>
             </div>
@@ -207,7 +214,8 @@
       <p class="modal__text">Оставьте телефон — менеджер перезвонит в течение 15 минут и уточнит детали заказа.</p>
       <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
     </div>
-    <form class="form form--compact" action="success.html" method="get">
+    <form class="form form--compact" id="quick-order-form" action="success.html" method="get">
+      <div class="form-status is-hidden" id="quick-order-status" role="status" aria-live="polite"></div>
       <fieldset class="form__fieldset">
         <legend class="visually-hidden">Данные для быстрого заказа</legend>
         <div class="form__field">
@@ -280,6 +288,11 @@
     </div>
     <a class="to-top" href="#top" aria-label="Наверх">↑</a>
   </footer>
-  <script src="js/main.js"></script>
+    <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

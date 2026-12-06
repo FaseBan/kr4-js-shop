@@ -8,6 +8,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -35,7 +36,12 @@
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
-      <a class="button button--small site-header__cta" href="order.html">Оформить заявку</a>
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему">☾ Тёмная</button>
+        <a class="button button--small cart-link" href="cart.html">
+          Корзина <span class="badge-count" data-cart-count>0</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -98,6 +104,11 @@
     </div>
     <a class="to-top" href="#top" aria-label="Наверх">↑</a>
   </footer>
+    <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
