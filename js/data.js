@@ -1,10 +1,4 @@
-/*
- * js/data.js — данные каталога товаров и промокодов чайной лавки «Листок».
- * Единая структура каждого товара:
- * id, title, category, categoryLabel, price (число), oldPrice (число | null),
- * unit, isAvailable (boolean), isPopular (boolean), badge, badgeType, rating,
- * imageBase, description.
- */
+// Товары каталога и промокоды
 const products = [
   {
     id: 1,

@@ -1,7 +1,4 @@
-/*
- * js/cart.js — корзина, избранное, промокоды, расчёт суммы через reduce(),
- * сохранение состояния в localStorage и безопасные тост-уведомления (textContent).
- */
+// Корзина, избранное, промокоды и сохранение в localStorage
 (() => {
   const CART_KEY = 'listok_cart_v1';
   const FAV_KEY = 'listok_favorites_v1';

@@ -1,11 +1,6 @@
-/*
- * js/catalog.js — динамическая генерация карточек товаров (createElement,
- * textContent, classList, append), живой поиск (input), фильтрация по
- * категории / наличию / избранному / цене (change), сортировка копии массива
- * и расширенное пустое состояние с кнопкой сброса.
- */
+// Каталог: вывод карточек, поиск, фильтры и сортировка
 (() => {
-  // Универсальный безопасный конструктор DOM-карточки товара (createElement + textContent)
+  // Создание карточки товара
   function createProductCard(product, options = {}) {
     const isFav = window.ShopCart ? window.ShopCart.isFavorite(product.id) : false;
 
